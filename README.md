@@ -1,20 +1,17 @@
-# Hi, I'm Christian 👋
+# Hi, I'm Christian DeCollibus
 
-I build practical tools at the intersection of **AI, automation, and data**.
+I build AI agents and practical tools that let people create software by talking to it.
 
-## What I'm focused on
-- AI-assisted workflows
-- Python-based dashboards and utilities
-- Shipping small tools that solve real problems
+## What I'm building
 
-## Featured project
-- **[gdp-dashboard](https://github.com/decollibus10/gdp-dashboard)** — interactive GDP data dashboard and analysis tooling in Python.
+- **[OneRoom](https://1room.dev)** — a voice-first website builder and AI workspace. See the [public OneRoom repo and Roomie demo](https://github.com/decollibus10/one-room) or try the [Windows early access build](https://github.com/decollibus10/oneroom-early-access).
+- **[LIMBIC](https://github.com/decollibus10/limbic-agent-dispatcher)** — a Python dispatch layer that helps coordinate a fleet of AI agents.
+- **[Quant backtesting engine](https://github.com/decollibus10/quant-backtesting-engine)** — research and backtesting for intraday stock strategies in Python.
+- **[GDP dashboard](https://github.com/decollibus10/gdp-dashboard)** — an interactive Streamlit view of countries' GDP.
 
-## Currently improving
-- cleaner project structure
-- stronger docs and demos
-- consistent release hygiene
+I work mainly with Python and TypeScript, and I'm open to AI engineering roles, collaborations, and early users for OneRoom.
 
----
+## Contact
 
-If you want to collaborate on useful AI + automation projects, feel free to connect.
+- X: [@CDeCollibus](https://x.com/CDeCollibus)
+- OneRoom: [https://1room.dev](https://1room.dev)
