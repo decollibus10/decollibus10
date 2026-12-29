@@ -1,18 +1,14 @@
 # 👋 Hi, I'm Christian DeCollibus
 
-I build **[OneRoom](https://1room.dev)**, a voice-first website builder and AI workspace that lets people create websites by describing them out loud, without writing code.
+I build **[OneRoom](https://1room.dev)**, an AI coworker workspace where different AI tools share one memory of your project and ask before anything sensitive.
 
 [1room.dev](https://1room.dev) · X: [@CDeCollibus](https://x.com/CDeCollibus)
 
 ## 🚀 Featured project: OneRoom
 
-**[OneRoom](https://1room.dev)** is for anyone who wants their own website or app but doesn't want to learn to code. You describe what you want in plain words, and AI (artificial intelligence) helps build it.
+**Stop re-explaining your project to every AI.** Text your AI coworkers from your phone or desktop. Need code? 1room Build plans the change and sends it back for your review. The current OneRoom is offered through a founding pilot; the free tracker on the site needs no account.
 
-- **Voice-first:** talk to it instead of filling in forms and menus.
-- **AI workspace:** a place to work alongside AI helpers, called agents, that can carry out tasks for you.
-- **Shared memory (invite-only pilot):** a way for different AI tools to remember the same notes.
-
-[Visit OneRoom](https://1room.dev) · [Public OneRoom repo and Roomie demo](https://github.com/decollibus10/one-room) · [Windows early access](https://github.com/decollibus10/oneroom-early-access)
+[Visit OneRoom](https://1room.dev) · [Earlier public repo and Roomie demo](https://github.com/decollibus10/one-room) · [Windows preview](https://github.com/decollibus10/oneroom-early-access)
 
 ## Other projects
 
@@ -28,7 +24,7 @@ I build **[OneRoom](https://1room.dev)**, a voice-first website builder and AI w
 ## 🧰 Skills and tech
 
 - **AI and agents:** AI agents, agentic AI, multi-agent systems, agent orchestration, agent memory, prompt-driven workflows, MCP (Model Context Protocol) servers
-- **AI products:** voice-first apps, conversational AI, AI website builder, AI workspace
+- **AI products:** voice-first apps, conversational AI, shared memory for AI agents, AI workspace
 - **Languages:** Python, TypeScript, JavaScript
 - **Web:** Next.js, React, Astro, Cloudflare Workers and Pages, Supabase, static sites
 - **Automation:** Python automation, command-line tools, GitHub Actions CI
@@ -45,4 +41,4 @@ I'm **open to AI roles**, collaborations, and early users for OneRoom.
 
 ---
 
-**Keywords:** AI builder, AI agents, agentic AI, LLM apps, generative AI, voice AI, AI website builder, no-code, prompt engineering, MCP, Python, TypeScript, Next.js, automation, data visualization, Streamlit, quantitative finance, backtesting, fintech, Solana
+**Keywords:** AI builder, AI agents, agentic AI, LLM apps, generative AI, voice AI, shared memory, agent memory, no-code, prompt engineering, MCP, Python, TypeScript, Next.js, automation, data visualization, Streamlit, quantitative finance, backtesting, fintech, Solana
