@@ -1,14 +1,14 @@
 # Christian DeCollibus
 
-Founder of [OneRoom](https://1room.dev). I build tools that help AI agents
-share project context, respect permissions and recover from interruptions.
+Founder of OneRoom. I build and test tools that let agents share decisions, check permissions and resume interrupted work.
 
 ## OneRoom
 
-OneRoom is an AI coworker workspace built around a shared memory of your
-project. The current product is available through a founding pilot.
+I’m building OneRoom as a conversational super-app for AI. You tell Roomie, your personal agent, what you want to do. Roomie can coordinate a team of agents. BetterWaze, AgentHub and Creator Studio are the mini-apps in this design.
 
-[Explore OneRoom](https://1room.dev) · [Earlier public code](https://github.com/decollibus10/one-room)
+Binary Bridge maps each request to an action you’ve authorized. Academy checks the result. RoomOS is a longer-term goal for supported hardware, an alternative operating system still in development.
+
+[Explore OneRoom](https://1room.dev) · [Earlier public code](https://github.com/decollibus10/one-room) · [Try the offline Roomie example](https://github.com/decollibus10/one-room/tree/main/roomie)
 
 ## Selected engineering work
 
@@ -30,9 +30,7 @@ project. The current product is available through a founding pilot.
 
 ## Build with me
 
-[Roomie](https://github.com/decollibus10/one-room/tree/main/roomie)
-is a standalone offline agent harness for testing permissions, result
-verification and duplicate requests. Apache 2.0 covers this toolkit only.
+The public [Roomie example](https://github.com/decollibus10/one-room/tree/main/roomie) uses synthetic data and a mock tool to demonstrate permission checks, result verification and duplicate requests. Apache 2.0 covers this toolkit only.
 
 [Contribute a reproducible improvement →](https://github.com/decollibus10/one-room/issues/9)
 
