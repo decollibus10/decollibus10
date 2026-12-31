@@ -35,3 +35,9 @@ The public [Roomie example](https://github.com/decollibus10/one-room/tree/main/r
 [Contribute a reproducible improvement →](https://github.com/decollibus10/one-room/issues/9)
 
 Open to AI engineering roles and collaborations.
+
+## Collective intelligence research
+
+I run an open research program on **collective intelligence** for AI agents: can agents that share *verified* experience through a common memory beat what any of them does alone — at equal cost, without sharing private data? Pre-registered tests, blind independent scoring, published nulls. Current standing: we claim protocol, not an effect.
+
+→ [The collective intelligence program record](https://github.com/decollibus10/oneroom-collective-intelligence/blob/main/COLLECTIVE-INTELLIGENCE.md)
